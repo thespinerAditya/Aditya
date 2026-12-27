@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-labelledby="title desc">
+<title id="title">Aditya Wellness logo</title><desc id="desc">A rising sun over a stylized leaf and motion line, with Aditya Wellness wordmark.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7a84b"/><stop offset="1" stop-color="#e66b45"/></linearGradient></defs>
+<rect width="640" height="220" rx="28" fill="#102d27"/>
+<g transform="translate(36 25)"><circle cx="84" cy="75" r="47" fill="url(#g)"/><path d="M22 126 Q84 78 146 126" fill="none" stroke="#f4f0df" stroke-width="10" stroke-linecap="round"/><path d="M84 110 C49 95 44 62 79 49 C108 65 112 89 84 110Z" fill="#8bc6a3"/><path d="M84 105 Q81 82 66 68" fill="none" stroke="#102d27" stroke-width="4" stroke-linecap="round"/><path d="M18 145 H150" stroke="#f4f0df" stroke-width="7" stroke-linecap="round"/></g>
+<text x="220" y="102" fill="#f4f0df" font-family="Arial,sans-serif" font-size="47" font-weight="700" letter-spacing="1">ADITYA</text><text x="222" y="148" fill="#8bc6a3" font-family="Arial,sans-serif" font-size="27" font-weight="600" letter-spacing="7">WELLNESS</text><text x="222" y="179" fill="#d8e3d9" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">FEEL BETTER. MOVE STRONGER.</text></svg>
